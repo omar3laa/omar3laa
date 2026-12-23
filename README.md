@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./Neon Tech AI Engineer Logo.png" width="100%" alt="Omar 3LAA - AI Engineer"/>
+<img src="./Omar 3Laa_ AI Engineer Vision.png" width="100%" alt="Omar 3LAA - AI Engineer"/>
 
 </div>
 
