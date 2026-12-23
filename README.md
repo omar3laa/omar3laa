@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**omar3laa/omar3laa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="./omar_3laa_linkedin_cover_1584x396.png" width="100%" alt="Omar 3LAA - AI Engineer"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+<h1 align="center">Hi, I'm Omar Alaa 👋</h1>
+
+<h3 align="center">AI Engineer | Machine Learning | Computer Vision</h3>
+
+<p align="center">
+  Build • Innovate • Automate
+</p>
